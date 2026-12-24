@@ -36,3 +36,9 @@ New matches enable zero-point red kings, a zero score for a successful Monkey ca
 You can click or drag cards. Drag a deck card onto an occupied slot to replace that card directly, then briefly reveal the new card. Space triggers the available action shown on the board, Enter calls Monkey on your turn, and P pauses or resumes play.
 
 The game saves preferences and match progress in the browser. After the last round, you can export the match log as TXT or download the structured match record as JSON.
+
+## License
+
+Copyright (C) 2026 Hongran Ye
+
+This project is licensed under the GNU General Public License v3.0 or later (`GPL-3.0-or-later`). See [LICENSE](LICENSE) for details.

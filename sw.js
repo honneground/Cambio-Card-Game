@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Hongran Ye
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 const scope = new URL(self.registration.scope);
 const cachePrefix = `monkey:${encodeURIComponent(scope.pathname)}:`;
 const cacheName = `${cachePrefix}v2`;
